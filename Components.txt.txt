@@ -1,0 +1,10 @@
+SMART CLASSROOM ENTRY COUNTER
+
+Components Required:
+
+1. Arduino UNO
+2. 2 IR Sensors
+3. 16*2 LCD Display
+4. Breadboard
+5. Jumper Wires
+6. USB Cable
